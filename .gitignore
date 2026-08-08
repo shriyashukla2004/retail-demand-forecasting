@@ -1,0 +1,22 @@
+# virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynd_checkpoints/
+
+# Environment Variables / secrets
+.env
+
+# IDE
+.vscode/
+
+#OS Files
+.DS_Store
+Thumbs.db
+
+# Raw datasets
+data/raw/*.csv
